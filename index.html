@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help & Support · SiteFrame</title><style>
+:root { color-scheme: light dark; --bg:#fff;--ink:#111c1a;--sub:#414f4c;--line:#dee5e2;--wash:#f2f7f5;--accent:#006a50 }
+@media (prefers-color-scheme:dark) {
+ :root{--bg:#080a09;--ink:#f3f9f8;--sub:#bbc9c6;--line:#2b3834;--wash:#141c19;--accent:#7ef3c8}
+}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-text-size-adjust:100%;padding:0 24px 26px;max-width:780px}
+a{color:var(--accent);text-underline-offset:4px}
+header,footer,.brand,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{padding:28px 0 24px;border-bottom:1px solid var(--line)}
+header>a,nav a{font-size:14px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+header>a:hover,nav a:hover{text-decoration:underline}
+.brand{font-size:22px;font-weight:740;letter-spacing:-.9px;gap:10px}
+.brand svg{background:black;width:42px;height:42px;padding:7px;border-radius:11px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;letter-spacing:-.045em;margin:42px 0 24px}
+h2{font-size:20px;line-height:1.35;letter-spacing:-.02em;margin:26px 0 6px}
+p{color:var(--sub);margin:4px 0 16px}
+.intro{background:var(--wash);border-left:4px solid var(--accent);padding:18px 20px;border-radius:0 12px 12px 0;font-size:17px}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;padding:16px 0;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--accent);font:500 24px/1 system-ui}
+details[open] summary::after{content:'−'}
+details[open] summary{color:var(--accent)}
+details p{padding-right:22px}
+address{background:var(--wash);padding:17px 20px;margin-top:30px;border-radius:14px;font-style:normal;overflow-wrap:anywhere}
+address a{display:block;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:14px;color:var(--sub)}
+nav{gap:18px}
+input,button{font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line)}
+input{width:100%;display:block;margin:6px 0 16px}
+button{font-weight:650;background:#72edbf;color:#0b2320;cursor:pointer;padding-inline:20px}
+form{padding:20px;background:var(--wash);border-radius:16px}
+form label{font-weight:600}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(max-width:430px){body{padding:0 18px 24px}h1{margin-top:30px}header{padding:20px 0}nav{gap:14px}}
+</style></head><body>
+<header><div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <path d="M3 13V7a4 4 0 0 1 4-4h6m14 0h6a4 4 0 0 1 4 4v6m0 14v6a4 4 0 0 1-4 4h-6m-14 0H7a4 4 0 0 1-4-4v-6" fill="none" stroke="#63F5BE" stroke-width="3.7" stroke-linecap="round"/>
+  <path fill="#63F5BE" fill-rule="evenodd" d="M20 32C18 30 9.5 23 9.5 17a10.5 10.5 0 0 1 21 0C30.5 23 22 30 20 32Zm0-19.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 1 0 0-8.8Z"/>
+</svg>
+SiteFrame</div><a lang="es" hreflang="es" href="es/index.html">Español</a></header>
+<main><h1>Help & Support</h1>
+<details><summary>How do I import a floor plan?</summary><p>Save an email attachment to Files first. In Projects, tap Import plans, choose a PDF and select an existing project or create one. Connected drives appear in Files under Browse → Locations.</p></details>
+<details><summary>How do I move a pin or its field of view?</summary><p>Tap to place a pin or drag to set its view. To adjust it later, hold the pin or cone for 0.7 seconds, then drag. Tap a pin to edit its notes, photos or videos.</p></details>
+<details><summary>Why can’t I record?</summary><p>On iPhone or iPad, open Settings → Privacy & Security. Allow camera access for SiteFrame. Recording video also needs microphone access. You can still add files or save a pin without media.</p></details>
+<details><summary>How do I back up or move my work?</summary><p>In Settings → Backup & Restore, choose one project item at a time. Save each ZIP outside the SiteFrame folder before deleting the app. Finish any markup and measurements first. Projects don’t sync automatically.</p></details>
+<details><summary>How do I restore an item?</summary><p>Choose Restore from ZIP and select the original SiteFrame ZIP without unzipping it. Each item opens as a new project. Existing projects stay unchanged. A PDF alone can’t restore an item.</p></details>
+<details><summary>Where are my videos?</summary><p>PDF pages show stills. Choose ZIP to keep the original clips in the Media folder. If you chose a PDF with attachments, save the video from the Attachments panel in desktop Adobe Acrobat Reader.</p></details>
+<details><summary>Where are my saved reports?</summary><p>On iPhone or iPad, look in Files → Browse → On My iPhone or On My iPad → SiteFrame. For a browser download, check Downloads. If you shared the file, check the destination you chose.</p></details>
+<address>Contact support<a href="mailto:dylsou07@gmail.com">dylsou07@gmail.com</a></address>
+</main>
+<footer><strong>SiteFrame</strong><nav><a href="index.html">Help & Support</a><a href="privacy.html">Privacy Policy</a></nav></footer>
+</body></html>
